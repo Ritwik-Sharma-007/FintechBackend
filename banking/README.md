@@ -115,6 +115,7 @@ Or run `MainMenu.java` directly from your IDE (IntelliJ / Eclipse).
 │  5. View Statement                   │
 │  6. Transfer Funds                   │
 │  7. List All Accounts                │
+│  8. Delete your account              │
 │  0. Exit                             │
 └──────────────────────────────────────┘
 
